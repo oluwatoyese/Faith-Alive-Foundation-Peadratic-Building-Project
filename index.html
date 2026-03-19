@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Faith Alive Children Hopital JOS Building Project Progress</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <h1>Faith Alive Children Hospital Jos Tracking Our Building Progress</h1>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+    <nav id="main-nav" class="main-nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>See how our project grows step by step</h2>
+    <button>Learn More</button>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Project Gallery</h2>
+    <p>Click a milestone above to view images in the project slideshow.</p>
+    <div class="gallery-preview">
+      <img src="images/foundation1.jpeg" alt="Project preview foundation 1" loading="lazy" style="max-width:47%;margin-right:6%;border-radius:8px;border:1px solid #ccc;" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'250\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23eee\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23666\' font-size=\'15\'%3EPreview image unavailable%3C/text%3E%3C/svg%3E';">
+      <img src="images/foundation2.jpeg" alt="Project preview foundation 2" loading="lazy" style="max-width:47%;margin-right:6%;border-radius:8px;border:1px solid #ccc;" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'250\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23eee\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23666\' font-size=\'15\'%3EPreview image unavailable%3C/text%3E%3C/svg%3E';">
+      <img src="images/foundation3.jpeg" alt="Project preview foundation 3" loading="lazy" style="max-width:47%;margin-right:6%;border-radius:8px;border:1px solid #ccc;" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'250\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23eee\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23666\' font-size=\'15\'%3EPreview image unavailable%3C/text%3E%3C/svg%3E';">
+      <img src="images/foundation4.jpeg" alt="Project preview foundation 4" loading="lazy" style="max-width:47%;margin-right:6%;border-radius:8px;border:1px solid #ccc;" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'250\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23eee\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23666\' font-size=\'15\'%3EPreview image unavailable%3C/text%3E%3C/svg%3E';">
+      <img src="images/foundation5.jpeg" alt="Project preview foundation 5" loading="lazy" style="max-width:47%;margin-right:6%;border-radius:8px;border:1px solid #ccc;" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'250\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23eee\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23666\' font-size=\'15\'%3EPreview image unavailable%3C/text%3E%3C/svg%3E';">
+      <img src="images/foundation6.jpeg" alt="Project preview foundation 6" loading="lazy" style="max-width:47%;margin-right:6%;border-radius:8px;border:1px solid #ccc;" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'250\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23eee\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23666\' font-size=\'15\'%3EPreview image unavailable%3C/text%3E%3C/svg%3E';">
+      <img src="images/foundation7.jpeg" alt="Project preview foundation 7" loading="lazy" style="max-width:47%;margin-right:6%;border-radius:8px;border:1px solid #ccc;" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'250\'%3E%3Crect width=\'100%25\' height=\'100%25\' fill=\'%23eee\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' dominant-baseline=\'middle\' text-anchor=\'middle\' fill=\'%23666\' font-size=\'15\'%3EPreview image unavailable%3C/text%3E%3C/svg%3E';">
+    </div>
+  </section>
+
+  <!-- Progress Bar -->
+  <section class="progress">
+    <h2>Project Completion</h2>
+    <div class="progress-container">
+      <div id="progress-bar"></div>
+      <div class="milestones"></div>
+    </div>
+    <p id="progress-text"></p>
+  </section>
+
+  <!-- Timeline View -->
+  <section id="timeline" class="timeline-view">
+    <h2>Project Timeline</h2>
+    <div id="timeline-list"></div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>For questions, partnership, and donation support, email us at <a href="mailto:info@faithalivefoundation.org">info@faithalivefoundation.org</a>.</p>
+    <p>Phone: +234 800 123 4567</p>
+  </section>
+
+  <section id="location" class="map-section">
+    <h2>Project Location</h2>
+    <p>Faith Alive Catholic Church Children Hospital, Jos, Plateau State, Nigeria.</p>
+    <div class="map-container">
+      <div id="google-map" style="width:100%;height:100%;"></div>
+      <div id="map-fallback" style="display:none; width:100%;height:100%;">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.6374529819954!2d8.898725315331677!3d9.893056692823917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105335f9f5a25c17%3A0x1fb7d3ac2d1fa278!2sPlateau%20State%2C%20Nigeria!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:10px;">
+      <button id="direction-btn" style="background:#004080; color:#fff; border:none; border-radius:5px; padding:10px 14px; cursor:pointer;">Get directions</button>
+    </div>
+    <p style="font-size:0.9rem; color:#555; margin-top:10px;">If the map fails to load, we show an embedded fallback map.</p>
+  </section>
+
+  <!-- Modal for Milestone Details -->
+  <div id="milestone-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-modal">&times;</span>
+      <h3 id="milestone-title"></h3>
+      <p id="milestone-description"></p>
+      <p id="milestone-status" class="milestone-status">Loading images...</p>
+      <div id="milestone-gallery" class="gallery-slideshow"></div>
+      <div id="milestone-thumbnails" class="milestone-thumbnails"></div>
+      <button id="prev-btn">◀ Prev</button>
+      <button id="next-btn">Next ▶</button>
+      <button id="slideshow-toggle">Pause ▶</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Building Project | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

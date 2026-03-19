@@ -1,0 +1,7 @@
+[
+  { "title": "Foundation Completed", "done": true, "icon": "🏗️", "content": "Concrete foundation poured successfully.", "images": ["foundation1.jpeg","foundation2.jpeg","foundation3.jpeg","foundation4.jpeg","foundation5.jpeg","foundation6.jpeg","foundation7.jpeg"] },
+  { "title": "Walls Up", "done": true, "icon": "🧱", "content": "Walls raised and structure taking shape.", "images": ["walls1.jpeg","walls2.jpeg"] },
+  { "title": "Roofing Installed", "done": true, "icon": "🏠", "content": "Roof installed, starting electrical work.", "images": ["roof1.jpeg","roof2.jpeg"] },
+  { "title": "Interior Finishing", "done": false, "icon": "🛋️", "content": "Interior finishing in progress.", "images": ["interior-before.jpeg","interior-after.jpeg"] }
+]
+
